@@ -1,0 +1,9 @@
+# Supply-chain safety: never install a package version published less than
+# 7 days ago (10080 minutes). Protects against compromised fresh releases.
+minimumReleaseAge: 10080
+
+# Native build scripts are blocked by default. Flip a package to true only if
+# the toolchain genuinely needs its postinstall to run.
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
